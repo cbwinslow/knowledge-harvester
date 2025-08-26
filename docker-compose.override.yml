@@ -1,0 +1,4 @@
+services:
+  crawl4ai:
+    build: ./services/crawl4ai_service
+    ports: ["8088:8088"]

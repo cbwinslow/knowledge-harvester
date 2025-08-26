@@ -1,0 +1,9 @@
+{
+  "name": "@kh/worker",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  }
+}
